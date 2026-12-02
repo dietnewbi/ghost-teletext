@@ -1,0 +1,11 @@
+{
+  "source": "Sample data — transit crowding",
+  "fetchedAt": "static",
+  "crowding": [
+    { "hour": 7,  "line": "Central", "occupancy": 85 },
+    { "hour": 8,  "line": "Central", "occupancy": 95 },
+    { "hour": 9,  "line": "Central", "occupancy": 70 },
+    { "hour": 17, "line": "Central", "occupancy": 92 },
+    { "hour": 18, "line": "Central", "occupancy": 88 }
+  ]
+}

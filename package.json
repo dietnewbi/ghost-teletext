@@ -1,0 +1,19 @@
+{
+  "name": "ghost-teletext",
+  "version": "1.0.0",
+  "description": "Ghost Teletext — a Halloween teletext information service",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test js/verdict.test.js tests/staleness.test.js tests/pbt/*.test.js",
+    "test:pbt": "node --test tests/pbt/*.test.js",
+    "test:all": "node --test js/verdict.test.js tests/staleness.test.js tests/pbt/*.test.js",
+    "validate": "node tools/validate-page.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "fast-check": "^4.11.0"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create project skeleton — `index.html` and `css/teletext.css`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530668
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125538130
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126228784
+      }
+    ],
+    "2.1 Build the 40×24 DOM grid and `render(rows)` / `flash(pageNum)` methods": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530733
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126231629
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126476428
+      }
+    ],
+    "3. Implement `js/keypad.js` — keyboard and on-screen digit input": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530788
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126479634
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126735531
+      }
+    ],
+    "4. Implement `js/clock.js` and `js/subpage.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530822
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126482394
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126735718
+      }
+    ],
+    "6. Implement `js/data/fetcher.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530863
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126746233
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126876270
+      }
+    ],
+    "7.1 Implement `computeVerdict(input: VerdictInput): VerdictResult`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530893
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126879965
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796129010012
+      }
+    ],
+    "8. Checkpoint — core layer complete": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530926
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796129012817
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796129063492
+      }
+    ],
+    "9. Create sample JSON files and implement `js/router.js` + `PageRegistry`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530969
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796129066672
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796130230911
+      }
+    ],
+    "10.1 Implement `p100.js` — Index page": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125530999
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796130234358
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170622907
+      }
+    ],
+    "10.2 Implement `p101.js` — Weather page (live Open-Meteo)": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531031
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796130237254
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170623318
+      }
+    ],
+    "10.3 Implement `p201.js`, `p301.js`, `p401.js` — Sample-data pages": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531065
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796130239962
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170623924
+      }
+    ],
+    "11.1 Implement `splitSubpages(rows, maxRows = 22)` in `subpage.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531111
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796130242845
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170624366
+      }
+    ],
+    "12.1 Implement `scanGhosts(): GhostCell[]` in `ghost.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531161
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170627823
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796176170261
+      }
+    ],
+    "12.4 Implement `p666.js` — Ghost page renderer": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531199
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796176173171
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796176609566
+      }
+    ],
+    "13. Implement `js/main.js` — application entry point": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531240
+      },
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796176612858
+      },
+      {
+        "executionId": "fca3a76d-bee1-4297-b7d0-9c4f5100ffd3",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796177895317
+      }
+    ],
+    "14. Checkpoint — full app wired and manual smoke check": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531282
+      },
+      {
+        "executionId": "fca3a76d-bee1-4297-b7d0-9c4f5100ffd3",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796177898101
+      }
+    ],
+    "15.1 Implement `tools/validate-page.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531349
+      }
+    ],
+    "15.3 Create `.kiro/hooks/validate-page.json`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531392
+      }
+    ],
+    "16. Final checkpoint — all tests pass and hook fires correctly": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796125531430
+      }
+    ],
+    "2. Implement `js/renderer.js` — DOM grid and render API": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796126476466
+      }
+    ],
+    "7. Implement `js/verdict.js` — pure verdict engine": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796129010048
+      }
+    ],
+    "10. Implement page modules `js/pages/p100.js` through `js/pages/p401.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170623950
+      }
+    ],
+    "11. Implement sub-page split and wire `js/subpage.js` into renderer flow": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796170624398
+      }
+    ],
+    "12. Implement `js/data/ghost.js` and `js/pages/p666.js`": [
+      {
+        "executionId": "1a5995dd-3f04-462f-84b3-69b0cc54e819",
+        "chatSessionId": "sess_c9c58340-a034-4a8b-8c1b-5ebc46d6e7ef",
+        "timestamp": 1796176609610
+      }
+    ]
+  }
+}

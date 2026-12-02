@@ -1,0 +1,9 @@
+{
+  "source": "Sample data — quiet facilities",
+  "fetchedAt": "static",
+  "facilities": [
+    { "name": "City Library",      "occupancy": 20, "capacity": 100 },
+    { "name": "Riverside Park",    "occupancy": 15, "capacity": 200 },
+    { "name": "Community Centre",  "occupancy": 45, "capacity": 150 }
+  ]
+}

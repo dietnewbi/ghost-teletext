@@ -1,0 +1,215 @@
+/* ============================================================
+   Ghost Teletext — teletext.css
+   40 columns × 24 rows, 8 colours, monospace, no gradients.
+   ============================================================ */
+
+/* ----------------------------------------------------------
+   Reset / base
+   ---------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+
+/* ----------------------------------------------------------
+   Screen — the 40×24 grid container
+   Scale: clamp keeps the grid between 375 px phones
+   and 1920 px desktops without breaking the 40×24 layout.
+
+   Each cell is 1ch wide × 1.2em tall.
+   At the base font-size of clamp(8px, 2.0vw, 19.2px):
+     - 40ch  = 40 × 1ch  → full row width
+     - 24 rows × 1.2em  → full grid height
+   ---------------------------------------------------------- */
+#screen {
+  /* One "character unit" drives all sizing. */
+  font-size: clamp(8px, 2.0vw, 19.2px);
+
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  line-height: 1.2em;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(24, 1.2em);
+
+  /* Exact pixel dimensions derived from the font size above. */
+  width: 40ch;
+  height: calc(24 * 1.2em);
+
+  /* Black default background — no gradients ever. */
+  background-color: #000;
+  color: #fff;
+
+  /* Prevent text selection (authentic TV feel). */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ----------------------------------------------------------
+   Row
+   ---------------------------------------------------------- */
+.row {
+  display: grid;
+  grid-template-columns: repeat(40, 1ch);
+  height: 1.2em;
+  overflow: hidden;
+}
+
+/* ----------------------------------------------------------
+   Cell
+   ---------------------------------------------------------- */
+.cell {
+  display: inline-block;
+  width: 1ch;
+  height: 1.2em;
+  overflow: hidden;
+  white-space: pre; /* preserve spaces */
+}
+
+/* ----------------------------------------------------------
+   8 Teletext foreground colours  (data-fg="…")
+   ---------------------------------------------------------- */
+[data-fg="black"]   { color: #000; }
+[data-fg="red"]     { color: #f00; }
+[data-fg="green"]   { color: #0f0; }
+[data-fg="yellow"]  { color: #ff0; }
+[data-fg="blue"]    { color: #00f; }
+[data-fg="magenta"] { color: #f0f; }
+[data-fg="cyan"]    { color: #0ff; }
+[data-fg="white"]   { color: #fff; }
+
+/* ----------------------------------------------------------
+   8 Teletext background colours  (data-bg="…")
+   ---------------------------------------------------------- */
+[data-bg="black"]   { background-color: #000; }
+[data-bg="red"]     { background-color: #f00; }
+[data-bg="green"]   { background-color: #0f0; }
+[data-bg="yellow"]  { background-color: #ff0; }
+[data-bg="blue"]    { background-color: #00f; }
+[data-bg="magenta"] { background-color: #f0f; }
+[data-bg="cyan"]    { background-color: #0ff; }
+[data-bg="white"]   { background-color: #fff; }
+
+/* ----------------------------------------------------------
+   Blink animation — step-end for authentic teletext flicker
+   ---------------------------------------------------------- */
+@keyframes blink {
+  0%, 100% { visibility: visible; }
+  50%       { visibility: hidden;  }
+}
+
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* ----------------------------------------------------------
+   Row 0 — header bar (white text on blue background)
+   Targeted via :first-child so the page JS need not add
+   a class; the renderer still controls individual cell
+   data-fg / data-bg.
+   ---------------------------------------------------------- */
+#screen .row:first-child {
+  background-color: #00f; /* blue header default */
+  color: #fff;
+}
+
+/* ----------------------------------------------------------
+   Row 23 — fastext row (black text, coloured segments
+   are set cell-by-cell via data-bg by fastext.js)
+   ---------------------------------------------------------- */
+#screen .row:last-child {
+  background-color: #000;
+}
+
+/* ----------------------------------------------------------
+   Viewport clamp guard:
+   Below 320 px we still try to fit by scaling the font
+   further. 375 px is the stated lower bound, but we do not
+   clip narrower screens — we just let them scroll
+   horizontally rather than overlap content.
+   ---------------------------------------------------------- */
+@media (max-width: 374px) {
+  #screen {
+    font-size: 8px; /* hard floor */
+  }
+}
+
+/* ----------------------------------------------------------
+   On-screen keypad  (#keypad)
+   Touch-friendly digit buttons below the teletext screen.
+   Visible at all viewport widths; sized generously for
+   thumbs on 375 px phones.
+   ---------------------------------------------------------- */
+body {
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow: auto; /* allow scroll when keypad is visible */
+}
+
+#keypad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.keypad-row {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.keypad-btn {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: clamp(14px, 2.5vw, 20px);
+
+  /* Touch target minimum: 44×44 px (Apple HIG / WCAG 2.5.5) */
+  min-width: 2.8rem;
+  min-height: 2.8rem;
+  padding: 0.3rem 0.6rem;
+
+  background-color: #111;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+
+  /* No browser default button styling */
+  -webkit-appearance: none;
+  appearance: none;
+
+  /* Prevent text selection on rapid taps */
+  user-select: none;
+  -webkit-user-select: none;
+
+  transition: background-color 0.08s;
+}
+
+.keypad-btn:hover,
+.keypad-btn:focus-visible {
+  background-color: #333;
+  outline: 2px solid #0ff;
+  outline-offset: 2px;
+}
+
+.keypad-btn:active {
+  background-color: #555;
+}
+
+.keypad-clear {
+  color: #f00;
+  border-color: #f00;
+  min-width: 6rem; /* wider than digit buttons */
+}

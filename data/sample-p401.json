@@ -1,0 +1,9 @@
+{
+  "source": "Sample data — announcements",
+  "fetchedAt": "static",
+  "announcements": [
+    { "time": "09:00", "title": "Town Hall Open Day",       "venue": "City Hall"      },
+    { "time": "14:00", "title": "Free Concert in the Park", "venue": "Riverside"      },
+    { "time": "19:30", "title": "Community Meeting",        "venue": "Council Offices" }
+  ]
+}
